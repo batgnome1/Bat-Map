@@ -1,0 +1,72 @@
+[
+    {
+        "title": "Museum of Sonoma County",
+        "lat": 38.44182844349329,
+        "lng": -122.71841173759198,
+        "address": "425 7th St, Santa Rosa, CA 95401",
+        "description": "The mission of the Museum of Sonoma County is to engage and inspire our diverse community with art and history exhibitions, collections, and public programs that are inclusive, educational, and relevant."
+    },
+    {
+        "title": "Land and Water Coffee",
+        "lat": 38.440995995665304,
+        "lng": -122.71343035853947,
+        "address": "621 4th St, Santa Rosa, CA 95404",
+        "description": "Land and Water Coffee is a specialty coffee roasting company in Santa Rosa, CA. All our coffees are ethically and sustainably sourced, and meticulously roasted for balance."
+    },
+    {
+        "title": "Espressioso's Coffee",
+        "lat": 38.440373002530876,
+        "lng": -122.71479660935584,
+        "address": "529 4th St. Santa Rosa, CA 95401",
+        "description": "Espressiosos Coffee carefully selects ethically sourced coffee with smaller family farms, allowing our approach to roasting and brewing to be more dynamic, intuitive, and an overall greater coffee experience."
+    },
+    {
+        "title": "Crooks Coffee",
+        "lat": 38.441488043211706,
+        "lng": -122.7145597872692,
+        "address": "404c Mendocino Ave, Santa Rosa, CA 95404",
+        "description": "Family-owned coffee shop serving breakfast, sandwiches, and pastries, plus live performances."
+    },
+    {
+        "title": "Treehorn Books",
+        "lat": 38.4410558068097,
+        "lng": -122.71324726259977,
+        "address": "625 4th St, Santa Rosa, CA 95404",
+        "description": "Treehorn Books was founded in 1979 by two college friends who wanted to offer everything from rare antiquarian books to quality editions of more modern literature. Grant, the son of one of the founders, minds the shop today. If you’re seeking out-of-print, collectible, signed, or other precious books this would be your first stop, especially the Rare Book Room. It’s an adventure in its own right, but unfortunately only open by appointment or request."
+    },
+    {
+        "title": "Barnes N Noble",
+        "lat": 38.44116347453921,
+        "lng": -122.71190884031039,
+        "address": "700 4th St, Santa Rosa, CA 95404",
+        "description": "The corporate option."
+    },
+    {
+        "title": "Sonoma County Library: Central Library",
+        "lat": 38.44129584070595,
+        "lng": -122.71056714222036,
+        "address": "211 E St, Santa Rosa, CA 95404",
+        "description": "The Central branch of the Sonoma County Library has been providing library services to the citizens of Santa Rosa since 1859."
+    },
+    {
+        "title": "Tesla",
+        "lat": 38.47411797528971,
+        "lng": -122.73787503944524,
+        "address": "3286 Airway Dr, Santa Rosa, CA 95403",
+        "description": "Join the movement. Learn more here - <a href='https://www.teslatakedown.com/' target='_blank'>Tesla Takedown</a>"
+    },
+    {
+        "title": "Falafel Hut",
+        "lat": 38.4414633700121,
+        "lng": -122.71233811254099,
+        "address": "701 4th St, Santa Rosa, CA 95404",
+        "description": "Middle Eastern Cuisine."
+    },
+    {
+        "title": "L'Oro di Napoli",
+        "lat": 38.44106660156316,
+        "lng": -122.71311457376217,
+        "address": "629 4th St, Santa Rosa, CA 95404",
+        "description": "Join us at L'Oro Di Napoli, where every bite transports you to the vibrant streets of Naples, immersing you in the rich heritage and culinary traditions of Italy."
+    }
+]
